@@ -1,0 +1,32 @@
+
+
+/* login.css */
+body {
+    display: flex; /*柔軟レイアウトを有効に*/
+    justify-content: center; /*横方向で中央に持ってくる*/
+    align-items: center; /*縦方向に中央に持ってくる*/
+}
+
+/* login.css */
+input[type="text"],
+textarea {
+    height: 10px;
+    width: 157px; /*幅を180ピクセルに固定*/
+    padding: 4px 6px; /* ← テキストと枠の間の余白を小さめに */
+    margin-bottom: 10px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input[type="password"] {
+    appearance: none;            /* ブラウザ独自の見た目を無効化 */
+    border: 1px solid #000;      /* 枠線を#999*/
+    color: #000;                 /* 文字色を黒に */
+    height: 12px;
+    width: 157px; /*幅を180ピクセルに固定*/
+    padding: 4px 6px; /* ← テキストと枠の間の余白を小さめに */
+    margin-bottom: 10px;
+    border-radius: 4px;
+    font-size: 14px;
+}

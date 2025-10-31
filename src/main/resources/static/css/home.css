@@ -1,0 +1,52 @@
+/*入力フォーム*/
+input[type="text"]{
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.filtering{
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+input[type="text"]{
+    height: 10px;
+    width:200px;
+    border: 1px solid;
+}
+
+.post{
+    background-color: #f9f9f9;     /* 薄いグレー背景 */
+    border: 1px solid #ddd;        /* 枠線で区切る */
+    border-radius: 6px;            /* 少し丸みをつける */
+    padding: 8px 12px;            /* 内側余白 */
+    margin: 20px 0px;           /* 投稿同士の間隔 */
+    font-size: 18px;
+
+}
+
+.delete_button{
+    margin: 0px 900px;
+}
+
+
+.comment-area {
+    border-left: 3px solid #1976D2; /* 左に青ラインを入れる */
+    padding-left: 10px;
+    margin-top: 20px;
+}
+
+textarea {
+    width: 985px;      /* 横幅（px, %, em など指定可能） */
+    height: 132px;     /* 高さ */
+    font-size: 18px;   /* 文字サイズ */
+    padding: 6px;      /* テキストと枠の余白 */
+    border: 1px solid;
+    border-radius: 4px;
+    resize: none;      /* ←ユーザーがサイズ変更できないようにする（任意） */
+}

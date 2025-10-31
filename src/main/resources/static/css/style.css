@@ -1,0 +1,63 @@
+
+
+/*bodyタグの設定（ページ全体の設定）*/
+body {
+    font-family: "Noto Sans JP", "Noto Sans Japanese", sans-serif;
+    color: #333;
+    background-color: #F5F5F5;/*画面全体の背景色を薄いグレーに*/
+    margin: 0; /*ページ外側の余白を消す。画面の端からデザインを始める*/
+    padding: 0;/*ページ内側の余白を消す。不要な空間をなくして設計を正確にする*/
+}
+
+/*中身*/
+.container {
+    max-width: 1000px; /* この箱は横に最大1000pxまでしか広がらないようにする */
+    margin: 0 auto;    /* 上下0 / 左右は自動で均等 → 横方向の中央寄せ */
+    padding: 20px;     /* 内側の余白 */
+    background-color: #fff; /*中身の背景を白に*/
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+
+/*見出し*/
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    border-bottom: 4px solid #1976D2; /*h2テキストの下に青い2pxの線を引く。*/
+    padding-bottom: 5px; /*要素の内側のー下側にー5ピクセルの余白を作る*/
+}
+
+h3 {
+    font-size: 18px;
+    margin-top: 20px;/*要素の外側のー上側に20ピクセルの余白を作る*/
+    color: #1976D2;
+}
+
+
+/* ボタン */
+button,
+input[type="submit"] {/*←<button> と <input type="submit"> の両方に同じ見た目を当てる*/
+    background-color: #1976D2;
+    color: white; /*ボタンの文字色*/
+    border: none;/*枠線を消す*/
+    border-radius: 4px; /*4PX丸くする*/
+    padding: 8px 16px; /*ボタンの内側の余白。上下8px・左右16px。クリックしやすいサイズに広げてる*/
+    cursor: pointer; /*マウスを乗せたときにカーソルが「指マーク」になる。*/
+    font-size: 14px;
+}
+button:hover, input[type="submit"]:hover { /*:hover は「マウスが乗ってるとき」の状態を表す。ここでは「押せそう」っていう手応えを色で伝える*/
+    background-color: #1565C0; /* 濃い青に変化 */
+}
+
+
+/* エラーメッセージ全体の見た目 */
+.errorMessages {
+    color: #d32f2f;           /* 濃い赤（視認性の高い赤） */
+    background-color: #fdecea; /* 薄いピンクの背景*/
+    border: 1px solid #f5c6cb; /*枠線も淡い赤　solidは実線*/
+    border-radius: 4px;        /* 角を丸める */
+    padding: 8px 12px;         /* 余白 上下　左右*/
+    margin-bottom: 16px;       /* フォームとの間隔 「上」なら対応するのは margin-top*/
+    list-style-type: none;     /* 点（・）を消す */
+}
+

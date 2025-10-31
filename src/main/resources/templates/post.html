@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>新規投稿画面</title>
+
+    <!-- 共通CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/css/post.css}">
+
+    <!-- ページ専用CSS（あれば） -->
+</head>
+    <body>
+        <div class="container">
+            <div class="header-contents">
+            <h2>新規投稿</h2>
+            </div>
+
+            <div class="main-contents">
+                <div th:if="${errorMessages != null}" class="errorMessages">
+                    <li th:each="err : ${errorMessages}" th:text="${err}"></li>
+                </div>
+
+                <!--th:objectでFORMを指定し、th:fieldで属性を指定する。-->
+                <form th:action="@{/post}" method="post" th:object="${postForm}">
+                    <label>件名</label>
+                    <input type="text" th:field="*{title}" placeholder="30文字以内で入力してください"><br/>
+
+                    <label>カテゴリ</label>
+                    <input type="text" th:field="*{category}" placeholder="10文字以内で入力してください"><br/>
+
+                    <label>本文</label>
+                    <textarea th:field="*{text}" placeholder="1000文字以内で入力してください"></textarea><br/>
+
+                    <button type="submit">投稿</button>
+                </form>
+                <a th:href="@{/home}">戻る</a>
+            </div>
+        </div>
+    </body>
+</html>

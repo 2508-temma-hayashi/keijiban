@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>ログイン</title>
+
+        <!-- 共通CSS -->
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+        <link rel="stylesheet" th:href="@{/css/login.css}">
+
+        <!-- ページ専用CSS（あれば） -->
+    </head>
+    <body>
+        <div class="container">
+            <h2>ログイン</h2>
+
+            <!-- エラーメッセージ -->
+            <div th:if="${errorMessages != null}" class="errorMessages" >
+                <li th:each="err : ${errorMessages}" th:text="${err}"></li>
+            </div>
+
+            <!--「このフォームは loginForm という箱に入るデータを扱うんだよ」ってth:objectで伝えてる-->
+            <form th:action="@{/login}" th:object="${loginForm}" method="post">
+                <label>アカウント：</label>
+
+                <!--<input name="account" value="${loginForm.account}">に変換してくれてる-->
+                <!--typeを省略すると自動でtextになる-->
+                <!--この書き方ならエラー出ても入力内容が保持される-->
+                <input th:field="*{account}"><br>
+
+                <label>パスワード：</label>
+                <input type="password" th:field="*{password}"><br>
+
+                <button type="submit">ログイン</button>
+            </form>
+        </div>
+    </body>
+</html>

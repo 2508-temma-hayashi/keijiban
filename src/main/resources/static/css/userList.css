@@ -1,0 +1,21 @@
+th, td {
+  border: 1px solid;    /* 線を引く */
+  padding: 6px;              /* 中の文字との余白 */
+  text-align: center;          /* 真ん中に寄せる */
+}
+
+button{
+    font-size: 14px;
+    padding: 8px 16px;
+    margin: 5px
+}
+
+/* 無効のボタン*/
+button:disabled {
+    background-color: #808080;  /* グレー */
+    color: #FFFFFF;
+    cursor: not-allowed;         /* 禁止マークカーソル */
+    border: none;
+}
+
+
